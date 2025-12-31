@@ -26,5 +26,3 @@ This project is configured for Cloudflare Pages deployment.
 - **Build command**: `npm run build`
 - **Build output directory**: `dist`
 
-The `wrangler.toml` file configures the deployment settings.
-
