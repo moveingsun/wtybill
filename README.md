@@ -21,3 +21,10 @@ The built files will be in the `dist` directory.
 
 This project is configured for Cloudflare Pages deployment.
 
+### Cloudflare Pages Configuration:
+- **Framework preset**: Vite
+- **Build command**: `npm run build`
+- **Build output directory**: `dist`
+
+The `wrangler.toml` file configures the deployment settings.
+
