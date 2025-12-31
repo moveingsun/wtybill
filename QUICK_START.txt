@@ -1,0 +1,67 @@
+╔════════════════════════════════════════════════════════════════╗
+║                   🚀 QUICK DEPLOYMENT GUIDE                    ║
+╚════════════════════════════════════════════════════════════════╝
+
+┌────────────────────────────────────────────────────────────────┐
+│  FASTEST METHOD (2 minutes)                                    │
+└────────────────────────────────────────────────────────────────┘
+
+  1. Build:    npm run build
+  2. Go to:    https://app.netlify.com/drop
+  3. Drag:     The 'dist' folder onto the page
+  4. Done!     Get your live URL instantly
+
+┌────────────────────────────────────────────────────────────────┐
+│  AUTOMATED SCRIPT                                              │
+└────────────────────────────────────────────────────────────────┘
+
+  ./deploy.sh
+
+  (Follow the on-screen instructions)
+
+┌────────────────────────────────────────────────────────────────┐
+│  GIT + NETLIFY (Continuous Deployment)                         │
+└────────────────────────────────────────────────────────────────┘
+
+  git add .
+  git commit -m "Ready to deploy"
+  git remote add origin https://github.com/YOUR_USERNAME/wtybill.git
+  git push -u origin main
+
+  Then: Import project at https://netlify.com
+
+┌────────────────────────────────────────────────────────────────┐
+│  CONNECT SQUARESPACE DOMAIN                                    │
+└────────────────────────────────────────────────────────────────┘
+
+  Netlify Side:
+    → Domain Management → Add custom domain
+    → Copy DNS records
+
+  Squarespace Side:
+    → Settings → Domains → DNS Settings
+    → Add A and CNAME records from Netlify
+
+  Wait: 5-60 minutes for DNS propagation
+
+┌────────────────────────────────────────────────────────────────┐
+│  IMPORTANT: NO GCP NEEDED! ✅                                  │
+└────────────────────────────────────────────────────────────────┘
+
+  Static sites don't need:
+    ❌ Google Cloud Platform
+    ❌ Backend servers
+    ❌ Databases
+    ❌ Complex infrastructure
+
+  Use instead:
+    ✅ Netlify (FREE)
+    ✅ Vercel (FREE)
+    ✅ GitHub Pages (FREE)
+
+╔════════════════════════════════════════════════════════════════╗
+║  📖 Detailed docs: DEPLOYMENT.md                               ║
+║  📋 Full summary: DEPLOYMENT_SUMMARY.md                        ║
+║  📚 Project info: README.md                                    ║
+╚════════════════════════════════════════════════════════════════╝
+

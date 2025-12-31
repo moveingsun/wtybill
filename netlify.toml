@@ -1,0 +1,37 @@
+# Netlify configuration for static site deployment
+    Cache-Control = "public, max-age=31536000, immutable"
+  [headers.values]
+  for = "/*.css"
+[[headers]]
+
+    Cache-Control = "public, max-age=31536000, immutable"
+  [headers.values]
+  for = "/*.js"
+[[headers]]
+# Optional: Enable gzip compression
+
+    X-Content-Type-Options = "nosniff"
+    X-XSS-Protection = "1; mode=block"
+    X-Frame-Options = "DENY"
+  [headers.values]
+  for = "/*"
+[[headers]]
+# Optional: Set custom headers
+
+  status = 200
+  to = "/index.html"
+  from = "/*"
+[[redirects]]
+# Redirect rules for SPA (Single Page Application) routing
+
+  publish = "dist"
+  # Directory that contains the deploy-ready HTML files and assets
+
+  command = "npm run build"
+  # Build command
+
+  base = "."
+  # Directory to change to before starting a build
+[build]
+
+
