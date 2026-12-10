@@ -16,15 +16,19 @@ npm install
 npm run dev
 ```
 
-本地开发时没有 `/api/live`，直播状态会显示“查不到状态”，属于正常现象。
+`npm run dev` 只起 Vite，没有 `/api/live`，直播状态会显示“查不到状态”，属于正常现象。
 
-## 部署到 Cloudflare Pages
+## 部署
 
-- Framework preset：Vite
-- Build command：`npm run build`
-- Build output directory：`dist`
+站点跑在 Cloudflare Workers 上（静态资源加一个很小的 Worker），配置都在 `wrangler.jsonc`。
 
-`functions/api/live.js` 会被 Pages 自动部署为 `/api/live`，用来查询斗鱼（官方房间接口）和 Twitch（decapi.me）的开播状态，缓存 60 秒。
+- 推送到 `main` 后由 Cloudflare Workers Builds 自动构建和发布
+- Build command：`npm run build`，Deploy command：`npx wrangler deploy`
+- 自定义域名 `www.wtybill.com` 和 `wtybill.com` 写在 `wrangler.jsonc` 的 `routes` 里，发布时自动建好 DNS；裸域会 301 跳到 www
+
+`worker/index.js` 提供 `/api/live`，查询斗鱼（官方房间接口）和 Twitch（decapi.me）的开播状态，缓存 60 秒。
+
+本地带 Worker 一起预览：`npm run preview`。
 
 ## 内容来源
 

@@ -1,4 +1,5 @@
-// Cloudflare Pages Function：GET /api/live
+// Cloudflare Worker：先处理裸域跳转和 /api/live，其余交给静态资源。
+// GET /api/live
 // 返回 { douyu: { live, title }, twitch: { live } }，live 为 null 表示查不到。
 
 const UA = 'Mozilla/5.0 (compatible; wtybill-fan-site)';
@@ -27,7 +28,7 @@ async function getTwitch() {
   }
 }
 
-export async function onRequestGet() {
+async function live() {
   const [douyu, twitch] = await Promise.all([getDouyu(), getTwitch()]);
   return new Response(JSON.stringify({ douyu, twitch }), {
     headers: {
@@ -36,3 +37,15 @@ export async function onRequestGet() {
     },
   });
 }
+
+export default {
+  async fetch(request, env) {
+    const url = new URL(request.url);
+    if (url.hostname === 'wtybill.com') {
+      url.hostname = 'www.wtybill.com';
+      return Response.redirect(url.toString(), 301);
+    }
+    if (url.pathname === '/api/live') return live();
+    return env.ASSETS.fetch(request);
+  },
+};

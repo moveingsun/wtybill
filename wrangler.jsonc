@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "wtybill",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "binding": "ASSETS",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page",
+    // 所有请求先经过 Worker：裸域跳到 www，/api/live 查直播状态
+    "run_worker_first": true
+  },
+  "routes": [
+    { "pattern": "www.wtybill.com", "custom_domain": true },
+    { "pattern": "wtybill.com", "custom_domain": true }
+  ],
+  "observability": { "enabled": true }
+}

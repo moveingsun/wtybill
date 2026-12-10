@@ -224,7 +224,14 @@ function aboutPage() {
   </section>`;
 }
 
-const pages: Record<string, () => string> = { home, videos: videosPage, creators: creatorsPage, memes: memesPage, about: aboutPage };
+const notFound = () => `
+  <section class="page-head">
+    <h1>这一页被鸽了</h1>
+    <p>地址可能打错了，或者这一页已经搬走。</p>
+    <p><a href="/">回到首页</a></p>
+  </section>`;
+
+const pages: Record<string, () => string> = { notfound: notFound, home, videos: videosPage, creators: creatorsPage, memes: memesPage, about: aboutPage };
 app.innerHTML = header + `<main>${(pages[page] ?? home)()}</main>` + footer;
 
 if (page === 'home') {
