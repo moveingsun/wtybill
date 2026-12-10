@@ -1,10 +1,10 @@
-# wtybill 观众站
+# wtybill 粉丝站
 
-炉石主播 wtybill（方丈）的中文观众站，域名 [www.wtybill.com](https://www.wtybill.com)。这是观众做的站，不是官方网站。
+炉石主播 wtybill（方丈）的中文粉丝站，域名 [www.wtybill.com](https://www.wtybill.com)。这是粉丝做的站，不是官方网站。
 
 ## 页面
 
-- 首页：斗鱼和 Twitch 的直播状态、今日一梗、最近值得看
+- 首页：斗鱼和 Twitch 的直播状态、今日一梗、最近值得一看
 - 视频、二创作者、梗百科、关于
 
 所有文案、视频和梗都在 `src/data.ts`，改内容只需要改这一个文件。
@@ -16,7 +16,7 @@ npm install
 npm run dev
 ```
 
-`npm run dev` 只起 Vite，没有 `/api/live`，直播状态会显示“查不到状态”，属于正常现象。
+`npm run dev` 只起 Vite，没有 `/api/live`，直播状态会显示“查不到状态”，这是正常现象。
 
 ## 部署
 
@@ -32,4 +32,4 @@ npm run dev
 
 ## 内容来源
 
-梗的出处整理自萌娘百科和炉石传说中文维基的 Wtybill 条目，萌娘百科内容以 CC BY-NC-SA 4.0 授权。视频版权归各位作者。
+梗的出处整理自萌娘百科和炉石传说中文维基的 Wtybill 条目，萌娘百科的内容采用 CC BY-NC-SA 4.0 协议授权。视频版权归原作者所有。
