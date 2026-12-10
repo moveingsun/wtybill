@@ -33,25 +33,8 @@ const footer = `
   <p>${ext(links.douyu, '斗鱼 57321')}${ext(links.yuba, '斗鱼鱼吧')}${ext(links.twitch, 'Twitch')}${ext(links.bilibili, 'B站 炉石-bill')}</p>
 </footer>`;
 
-// 原创简笔画：寸头、西装领带，加一副外角上挑的尖角墨镜。不是照片，也不是任何人的作品截图。
-const face = `
-<svg viewBox="0 0 220 210" role="img" aria-label="戴着尖角墨镜、穿西装的方丈简笔画">
-  <path d="M22 210 Q110 140 198 210Z" fill="#2c3550"/>
-  <path d="M90 176 L110 210 L130 176Z" fill="#f8fcfd"/>
-  <path d="M105 184 H115 L118 210 H102Z" fill="#0b1222"/>
-  <circle cx="46" cy="110" r="15" fill="#e9bd92"/><circle cx="174" cy="110" r="15" fill="#e9bd92"/>
-  <ellipse cx="110" cy="106" rx="64" ry="72" fill="#f2cda6"/>
-  <path d="M47 96 Q46 30 110 30 Q174 30 173 96 Q142 66 110 66 Q78 66 47 96Z" fill="#2a2f3d"/>
-  <path d="M95 160 Q110 164 125 160" fill="none" stroke="#8a4230" stroke-width="5" stroke-linecap="round"/>
-  <g class="shades">
-    <clipPath id="visor"><path d="M20 70 L103 95 Q103 124 79 127 Q55 128 40 104Z M200 70 L117 95 Q117 124 141 127 Q165 128 180 104Z"/></clipPath>
-    <path d="M102 98 Q110 92 118 98" fill="none" stroke="#0b1222" stroke-width="5" stroke-linecap="round"/>
-    <path d="M20 70 L103 95 Q103 124 79 127 Q55 128 40 104Z M200 70 L117 95 Q117 124 141 127 Q165 128 180 104Z" fill="#0b1222" stroke="#f8fcfd" stroke-width="2.5" stroke-linejoin="miter"/>
-    <g clip-path="url(#visor)" stroke="#fff" stroke-linecap="round" opacity=".55">
-      <path d="M46 88 L90 101 M174 88 L130 101" stroke-width="4"/>
-    </g>
-  </g>
-</svg>`;
+// 首页的抠图：水友二创里那张戴尖角墨镜、穿西装的方丈。文件在 public/fangzhang.webp。
+const face = `<img src="/fangzhang.webp" width="560" height="743" alt="戴着尖角墨镜、穿西装打领带的方丈" decoding="async" />`;
 
 const memeCard = (m: Meme, id = '') => `
   <article class="meme"${id ? ` id="${id}"` : ''}>
@@ -321,7 +304,7 @@ function aboutPage() {
       <li>${ext(links.bilibili, 'B站：炉石-bill')}，和剪辑作者联合投稿的账号，没有官方认证标识。</li>
     </ul>
     <h2>关于这个站</h2>
-    <p>这是粉丝做的站，方丈本人知道，但不是官方网站，也不代表他本人或任何平台。站里不放他的真实姓名和家人信息，首页的墨镜头像是本站自己画的简笔画。发现内容有误，或者想撤下自己的视频链接，请到 ${ext('https://github.com/moveingsun/wtybill/issues', 'GitHub 提 issue')}。</p>
+    <p>这是粉丝做的站，方丈本人知道，但不是官方网站，也不代表他本人或任何平台。站里不放他的真实姓名和家人信息，首页那张戴墨镜的抠图出自水友的二创，原出处找到后会补上；原作者要是介意，说一声就撤。发现内容有误，或者想撤下自己的视频链接，请到 ${ext('https://github.com/moveingsun/wtybill/issues', 'GitHub 提 issue')}。</p>
   </section>`;
 }
 
