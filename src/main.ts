@@ -1,5 +1,5 @@
 import './style.css';
-import { links, creators, videos, featured, memeGroups, memeSources, checkedOn, bv, space } from './data';
+import { links, creators, videos, featured, recent, memeGroups, memeSources, checkedOn, bv, space } from './data';
 import type { Meme } from './data';
 
 const page = document.body.dataset.page ?? 'home';
@@ -71,7 +71,7 @@ function home() {
 
   <section class="band">
     <div class="band-head"><h2>最近值得看</h2></div>
-    <ul class="video-list">${[...videos[0].items.slice(0, 2), ...videos[1].items.slice(0, 2)].map(videoRow).join('')}</ul>
+    <ul class="video-list">${recent(8).map(videoRow).join('')}</ul>
     <p class="more"><a href="/videos.html">全部视频</a></p>
   </section>
 
@@ -116,7 +116,6 @@ async function loadLive() {
 
 function videosPage() {
   const replay = creators.filter((c) => c.kind === '每日完整回放');
-  const sam = creators.find((c) => c.uid === '2988322')!;
   return `
   <section class="page-head">
     <h1>视频</h1>
@@ -138,10 +137,6 @@ function videosPage() {
   </section>`,
     )
     .join('')}
-  <section class="band">
-    <div class="band-head"><h2>集锦与金曲</h2><p>${sam.about}</p></div>
-    <p>${sam.works.map((w) => w.title).join('、')}都在 ${ext(space(sam.uid) + '/upload/video', sam.name + ' 的投稿页')}。</p>
-  </section>
   <section class="band">
     <div class="band-head"><h2>直播回放</h2><p>每天更新，所以这里只放入口。</p></div>
     <ul class="video-list">
