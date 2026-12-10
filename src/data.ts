@@ -5,6 +5,8 @@ export const links = {
   douyu: 'https://www.douyu.com/57321',
   twitch: 'https://www.twitch.tv/wtybill',
   bilibili: 'https://space.bilibili.com/1450936316',
+  yuba: 'https://yuba.douyu.com/discussion/760/posts',
+  douyuReplay: 'https://v.douyu.com/author-replay/a1nAzjVXrAXJ',
 };
 
 export const checkedOn = '2026-12-09';
@@ -179,6 +181,10 @@ export const memeGroups: { group: string; intro: string; items: Meme[] }[] = [
       { term: '我又赚了！', origin: '方丈从不充值，竞技场再烂的牌也不重选，每多赢一场都要喊一句。' },
       { term: '产房传喜讯！', origin: '酒馆战棋里「小鬼妈妈」每次受击都会召唤一个恶魔，连着生的时候喊。' },
       { term: '也就打打我了！', origin: '战棋输了之后的自我安慰。' },
+      { term: '小老哥视频剪得挺好的嘛', origin: '方丈看到观众剪的视频时的夸法。现在每个二创视频的评论区第一排都是这句，“小老弟”“小老哥”也成了直播间的通用称呼。' },
+      { term: '你们懂我意思', reply: '懂了懂了', origin: '话说到一半不往下说，搓着手看弹幕。意思全靠观众自己悟。' },
+      { term: '元劈', origin: '一张元素牌的效果是“抽一张元素，并将其劈成两半”，方丈把它简称为元劈，念完自己笑了好几分钟停不下来。' },
+      { term: '这……诗人啊', origin: '“这是人啊”的谐音。对面打出离谱操作，或者自己的鹦鹉又在捣乱时的感叹。' },
     ],
   },
   {
@@ -187,6 +193,15 @@ export const memeGroups: { group: string; intro: string; items: Meme[] }[] = [
     items: [
       { term: '方丈', origin: '直播间热闹起来之后弹幕起的外号，本人欣然接受，还经常自黑。' },
       { term: '杰尼龟 / 龟龟', origin: '另一个外号。衍生梗：“杰尼龟三元一只，十元三只”“介龟不卖，听咪三块”。' },
+      { term: '水箭龟', origin: '杰尼龟进化到头就是水箭龟。播了十几年，龟龟也该进化了。具体是哪一场直播叫开的，等老观众来补。' },
+      { term: '北美精算师 / 失算精', origin: '观众说方丈的本职和精算有关，于是每次算错斩杀、数错伤害，弹幕就刷“北美精算师”，算错得离谱时升级为“失算精”。' },
+      { term: '菜bill', origin: '打出下饭操作时的称呼。年底会有人把一整年的菜bill时刻剪成合集，当春晚看。' },
+      { term: '阿丈 / 丈神', origin: '亲近一点叫阿丈，打出神操作或者随手十二胜的时候叫丈神。' },
+      { term: '师兄', origin: '全针教同门之间的互称。观众互相叫师兄，剪视频的作者也是师兄，“大师兄”则是最早一批剪方丈的人。' },
+      { term: '开门', reply: '几点才开门啊', origin: '开播叫开门，没播叫没开门。方丈住在美国，开门时间是北京时间深夜。' },
+      { term: '化缘', origin: '方丈从不充值，卡包和金币全靠打出来，观众管这叫化缘。靠对手失误赢下来的对局也算化缘成功。' },
+      { term: '龟运', origin: '方丈专属的运气。神抽叫逆天龟运，连着不来牌就是龟运耗尽。' },
+      { term: '方丈小心眼', origin: '封人又快又准，于是有了“你玩吧，方丈这人心眼很小的”。其实直播间弹幕环境是出了名的好。' },
       { term: '全针教 / 针细', origin: '方丈打牌很注重细节，弹幕说“细还是方丈细”，从“细”联想到“针”，观众于是自称全针教。' },
       { term: '电竞霍金', origin: '曾经直播十几个小时不离开座位。每次起身弹幕都刷“方丈站起来了！医学界的奇迹！”' },
       { term: '大师兄别骂了', origin: '方丈一离开，弹幕就开始骂他；他一回来，大家立刻改口“某某别骂了”，假装是别人在骂。' },
@@ -216,6 +231,32 @@ export const memeGroups: { group: string; intro: string; items: Meme[] }[] = [
     ],
   },
 ];
+
+// 首页弹幕墙上飘的句子，都是直播间和评论区里真有人刷的。
+export const danmaku = [
+  '不看，晕针！', '舒服了', '晚安', '大师兄别骂了', '细还是方丈细', '几点才开门啊',
+  '方丈站起来了！医学界的奇迹！', '北美精算师', '失算精', '菜bill', '逆天龟运', '师兄们好',
+  '风怒晕针', '小老哥视频剪得挺好的嘛', '口住！', '我又赚了！', '炉宗当立', '今 日 不 播',
+  '听不见你的笑我怎么睡得着', '介龟不卖，听咪三块', '这诗人啊', '化缘成功', '懂了懂了', '丈神！',
+];
+
+// 首页贴纸墙：外号 -> 梗百科里对应的词条名。
+export const stickers: { text: string; term: string }[] = [
+  { text: '方丈', term: '方丈' },
+  { text: '杰尼龟', term: '杰尼龟 / 龟龟' },
+  { text: '水箭龟', term: '水箭龟' },
+  { text: '北美精算师', term: '北美精算师 / 失算精' },
+  { text: '电竞霍金', term: '电竞霍金' },
+  { text: '菜bill', term: '菜bill' },
+  { text: '丈神', term: '阿丈 / 丈神' },
+  { text: '北美锁王', term: '北美锁王' },
+  { text: '全针教主', term: '全针教 / 针细' },
+  { text: '比尔盖祠', term: '锄大地 / 比尔盖祠' },
+  { text: '我贴鱼bill', term: '我贴鱼bill' },
+];
+
+export const allMemes = () => memeGroups.flatMap((g) => g.items);
+export const memeId = (term: string) => 'm' + allMemes().findIndex((m) => m.term === term);
 
 export const memeSources = [
   { name: '萌娘百科「Wtybill」条目', url: 'https://moegirl.uk/index.php?title=Wtybill&variant=zh' },
