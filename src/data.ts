@@ -1,0 +1,181 @@
+// 站内所有内容都在这个文件里，改文案、加视频、加梗只需要改这里。
+// 资料核对日期：2026-12-09。粉丝数会变，更新时请顺手改掉。
+
+export const links = {
+  douyu: 'https://www.douyu.com/57321',
+  twitch: 'https://www.twitch.tv/wtybill',
+  bilibili: 'https://space.bilibili.com/1450936316',
+};
+
+export const checkedOn = '2026-12-09';
+
+export type Creator = {
+  name: string;
+  uid: string;
+  fans: string;
+  kind: string;
+  about: string;
+  works: { title: string; bv?: string }[];
+};
+
+export const creators: Creator[] = [
+  {
+    name: '新奥尔良烤蘿莉',
+    uid: '107825234',
+    fans: '3.4万',
+    kind: '精选剪辑',
+    about: '和方丈的B站账号「炉石-bill」联合投稿，每期一个主题，剪得最勤也最像官方出品。',
+    works: [
+      { title: '全炉石孩子最多的主播（真的）', bv: 'BV11r1CzAE1U' },
+      { title: '全炉石最爱猪的主播', bv: 'BV1DDei6CEap' },
+    ],
+  },
+  {
+    name: '谷神未死',
+    uid: '11421405',
+    fans: '8.7万',
+    kind: '方丈的日常',
+    about: '《方丈的日常》作者，也是《逗鱼时刻》的后期。从2017年剪到现在，老观众的回忆都在这里。',
+    works: [
+      { title: '方丈竞技场 难绷狙击手', bv: 'BV1ZksA6qEAq' },
+      { title: '【wtybill】方丈“笑而不语”纯享版合集', bv: 'BV1gHWg6GEka' },
+    ],
+  },
+  {
+    name: 'SamSamSam丶',
+    uid: '2988322',
+    fans: '3.2万',
+    kind: '弹幕数据集锦与金曲',
+    about: '用弹幕数据找出直播间最爆的片段，做成月度集锦，还把方丈的口头禅写成歌。',
+    works: [{ title: '【丈时刻】wtybill搞笑集锦' }, { title: '【方丈】猪之歌' }, { title: '炉大爆' }],
+  },
+  {
+    name: '0海之影0',
+    uid: '422913899',
+    fans: '2033',
+    kind: '每日完整回放',
+    about: '每天一条完整录播，标题格式是【日期】wtybill：直播间标题。错过直播来这里补。',
+    works: [{ title: '【2026-12-09】wtybill：昨天2个12胜！', bv: 'BV1rNCBzvEMC' }],
+  },
+  {
+    name: '芬利Finley',
+    uid: '3546873111513173',
+    fans: '2847',
+    kind: '每日完整回放',
+    about: '自动录播多位炉石主播，方丈的每一场都有，标题带“直播回放”和开播时间。',
+    works: [{ title: '【wtybill】明天平衡补丁实装 2026/12/10 直播回放', bv: 'BV17EC6zvEgE' }],
+  },
+  {
+    name: '天天卡牌',
+    uid: '10462362',
+    fans: '228.6万',
+    kind: '逗鱼时刻',
+    about: '炉石圈最大的周更节目《逗鱼时刻》。方丈是常客，片头那句采访也出自他。',
+    works: [{ title: '【逗鱼时刻】第208期 方丈金卡少 说完我就跑' }],
+  },
+];
+
+export type Video = { title: string; bv: string; by: string; date: string };
+
+export const featured: Video = {
+  title: '全炉石孩子最多的主播（真的）',
+  bv: 'BV11r1CzAE1U',
+  by: '新奥尔良烤蘿莉',
+  date: '2026-12-02',
+};
+
+export const videos: { group: string; note: string; items: Video[] }[] = [
+  {
+    group: '精选剪辑',
+    note: '十分钟左右，一期一个主题。',
+    items: [
+      featured,
+      { title: '【wtybill】已私下和戴佳伟老师道歉！以后不会再说相关词汇 除非忍不住', bv: 'BV1fBW76CEMZ', by: '新奥尔良烤蘿莉', date: '2026-11-08' },
+      { title: '全炉石最爱猪的主播', bv: 'BV1DDei6CEap', by: '新奥尔良烤蘿莉', date: '2026-09-20' },
+      { title: '丈神他没骗我们，他真能随便十二胜【竞技场大师联赛】', bv: 'BV12a316MEXS', by: '新奥尔良烤蘿莉', date: '2026-07-29' },
+    ],
+  },
+  {
+    group: '方丈的日常',
+    note: '单局精彩对局和合集。',
+    items: [
+      { title: '方丈竞技场 难绷狙击手', bv: 'BV1ZksA6qEAq', by: '谷神未死', date: '2026-11-16' },
+      { title: '【方丈的日常】竞技场12胜！亡灵大军 生生不息', bv: 'BV1Q3WQ6FEDb', by: '谷神未死', date: '2026-11-11' },
+      { title: '方丈：我在“奥妮克希亚绷住挑战”中坚持了12秒', bv: 'BV1iQWy6UEe8', by: '谷神未死', date: '2026-11-11' },
+      { title: '【wtybill】方丈“笑而不语”纯享版合集', bv: 'BV1gHWg6GEka', by: '谷神未死', date: '2026-11-10' },
+    ],
+  },
+];
+
+export type Meme = { term: string; origin: string; reply?: string };
+
+export const memeGroups: { group: string; intro: string; items: Meme[] }[] = [
+  {
+    group: '名言',
+    intro: '直播里说出来、被弹幕记住的话。',
+    items: [
+      { term: '你们看我吊吗？', reply: '不看，晕针！', origin: '世锦赛冬季预选赛打进八强后接受 Frodan 采访，方丈问能不能用中文对观众说句话，然后说了这句。后来成了《逗鱼时刻》的片头，弹幕的标准回复是“不看，晕针”。' },
+      { term: '咪~', reply: '舒服了，晚安', origin: '模仿法师随从「巫师学徒」的英文攻击语音 “Me?”。晚安系列第一句，每次咪完弹幕就刷“舒服了”。' },
+      { term: '油腻噶！', reply: '晚安', origin: '模仿圣骑士随从「水文学家」的出场语音 “Eureka!”。晚安系列之一，后来越喊越敷衍，常被弹幕抓包。' },
+      { term: 'eng~~', origin: '模仿「莫罗斯」回合结束时的语音，晚安系列之一。这张卡很少见，所以听到算赚到。' },
+      { term: '来打我啊~', origin: '用控制卡组解完一波场，或者对面打脸不疼的时候的叫嚣。' },
+      { term: '无所吊味', origin: '就是“无所谓”。例：下回合我会爆一张牌，不过无所吊味。' },
+      { term: '我要去了~', origin: '最早是玩爆牌任务法，组件没凑齐但下回合就要死，只能强行启动时喊的。后来任何斩杀都能用。' },
+      { term: '完了，全TM完了', origin: '自己打错造成无法挽回的后果，或者被对面叫杀翻不了盘的时候。' },
+      { term: '口住！', origin: '“住口”倒过来说。屏蔽对手表情、禁言带节奏的弹幕、或者自己打错了希望大家装没看见时用。' },
+      { term: '贱人！', origin: '对手右手第一张神抽、或者装作没解牌骗他铺场之后，对对手的亲切称呼。' },
+      { term: '吓得我泳帽都掉了', origin: '早期发型很像泳帽，被弹幕调侃。衍生出“打爆泳帽”“修补泳帽”。' },
+      { term: '杰尼，自己人！', origin: '「始祖龟预言者」外号杰尼龟，和方丈的外号撞了。它会随机改变法术目标，所以方丈试图和同类沟通。' },
+      { term: '谁来狙我~', origin: '某次竞技场用法师抓到六张橙卡，得意地喊谁来狙我，结果三胜出局，上了当周《逗鱼时刻》封面。' },
+      { term: '呜呜 / 啊啊', origin: '模仿盗贼随从「闪狐」的入场叫声，和「死灵恶鬼」召唤出的食尸鬼的叫声。' },
+      { term: '被针怼了', origin: '“被针对了”。也指被飞刀、奥术射击这类小伤害出其不意地斩杀。' },
+      { term: '让他生，让他生', origin: '《九品芝麻官》的台词，场上不断产生衍生物时用。后来被锄宗改成“让他锄”。' },
+      { term: '我卜怕！', origin: '面对斩杀威胁时的大将风范，顺便玩了 DOTA 选手 pis 的梗。' },
+      { term: '我又赚了！', origin: '方丈从不充值，竞技场再烂的牌也不重选，每多赢一场都要喊一句。' },
+      { term: '产房传喜讯！', origin: '酒馆战棋里「小鬼妈妈」每次受击都会召唤一个恶魔，连着生的时候喊。' },
+      { term: '也就打打我了！', origin: '战棋输了之后的自我安慰。' },
+    ],
+  },
+  {
+    group: '外号与黑话',
+    intro: '弹幕给方丈起的名字，和直播间里才听得懂的词。',
+    items: [
+      { term: '方丈', origin: '直播间热闹起来之后弹幕起的外号，本人欣然接受，还经常自黑。' },
+      { term: '杰尼龟 / 龟龟', origin: '另一个外号。衍生梗：“杰尼龟三元一只，十元三只”“介龟不卖，听咪三块”。' },
+      { term: '全针教 / 针细', origin: '方丈打牌很注重细节，弹幕说“细还是方丈细”，从“细”联想到“针”，观众于是自称全针教。' },
+      { term: '电竞霍金', origin: '曾经直播十几个小时不离开座位。每次起身弹幕都刷“方丈站起来了！医学界的奇迹！”' },
+      { term: '大师兄别骂了', origin: '方丈一离开，弹幕就开始骂他；他一回来，大家立刻改口“某某别骂了”，假装是别人在骂。' },
+      { term: '死亡侧脸', origin: '方丈面前有两块屏幕，正脸在打牌，转成侧脸就是在封人。' },
+      { term: '尝精阁', origin: '直播间禁言的别称。带节奏的、出题的、刷跳舞表情的都进去过。' },
+      { term: '巴德里亚尔', origin: '方丈养的鹦鹉，本名囡囡。炉石里有只鹦鹉叫巴德里亚尔，观众就这么叫了。' },
+      { term: '今 日 不 播', origin: '方丈喜欢把直播间标题打成带空格的字。' },
+      { term: '锄大地 / 比尔盖祠', origin: '播《堡垒之夜》的时期。用锄头拆资源叫锄地，搭房子搭得快所以叫比尔盖祠。' },
+      { term: '北美锁王', origin: '战棋里买不起某个棋子时特别喜欢锁住商店，哪怕弹幕都觉得没必要。' },
+      { term: '我贴鱼bill', origin: '战棋里想把磁力模组贴到鱼人身上，结合 ID 里的 wty 得名。wty 还被解读成我头硬、我躺赢、温太医。' },
+    ],
+  },
+  {
+    group: '宗派',
+    intro: '仿《笑傲江湖》的剑宗气宗：想看方丈玩什么，就自称什么宗。口号是“某宗已死，某宗当立”。',
+    items: [
+      { term: '炉宗', origin: '看炉石传说的观众，最大的宗派。' },
+      { term: '竞宗', origin: '炉宗的一支，专看竞技场。' },
+      { term: '棋宗', origin: '2019年酒馆战棋上线后崛起，现在的主流。' },
+      { term: '锄宗', origin: '看《堡垒之夜》的观众。方丈不再锄地之后，锄宗亡了。' },
+      { term: '鸽宗', origin: '希望方丈今天不播的观众，一般是来捣乱的。' },
+      { term: '盗宗', origin: '方丈转播海外炉石比赛时的观众。' },
+      { term: '题宗', origin: '给方丈的操作出题的观众，已被集体禁言。' },
+      { term: '际霸宗', origin: '看方丈玩《星际争霸》重制版的观众，取“际霸”二字显得霸气。' },
+      { term: '糖宗', origin: '《糖果缤纷乐》和炉石联动送卡包那阵子冒出来的宗派。' },
+      { term: '其他', origin: '肥宗、VR宗、雷宗、乐宗、宝宗、舞宗、球宗、杀宗、套宗，各有各的来历。' },
+    ],
+  },
+];
+
+export const memeSources = [
+  { name: '萌娘百科「Wtybill」条目', url: 'https://moegirl.uk/index.php?title=Wtybill&variant=zh' },
+  { name: '炉石传说中文维基「Wtybill」', url: 'https://hearthstone.huijiwiki.com/wiki/Wtybill' },
+];
+
+export const bv = (id: string) => `https://www.bilibili.com/video/${id}/`;
+export const space = (uid: string) => `https://space.bilibili.com/${uid}`;
