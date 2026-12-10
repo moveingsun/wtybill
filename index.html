@@ -1,96 +1,14 @@
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <link rel="icon" type="image/svg+xml" href="/webstorm-icon-logo.svg" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>wtybill - Media Showcase</title>
-  <link rel="stylesheet" href="/style.css">
-</head>
-<body>
-<header class="header">
-  <h1>wtybill Media Showcase</h1>
-  <p>A demo of embedded content: Twitch, Bilibili, Images, Videos</p>
-</header>
-
-<main id="app">
-  <!-- Twitch Embed Section -->
-  <section class="media-section">
-    <h2>Twitch Stream</h2>
-    <div class="embed-container">
-      <!-- Replace CHANNEL_NAME with actual Twitch channel -->
-      <iframe
-        src="https://player.twitch.tv/?channel=CHANNEL_NAME&parent=localhost"
-        height="360"
-        width="640"
-        allowfullscreen="true">
-      </iframe>
-    </div>
-    <p class="info-text">Replace <code>CHANNEL_NAME</code> and <code>parent</code> domain in HTML</p>
-  </section>
-
-  <!-- Bilibili Video Section -->
-  <section class="media-section">
-    <h2>Bilibili Video</h2>
-    <div class="embed-container">
-      <!-- Replace BV_ID with actual Bilibili video ID -->
-      <iframe
-        src="//player.bilibili.com/player.html?bvid=BV1uT4y1P7CX&page=1"
-        scrolling="no"
-        border="0"
-        frameborder="no"
-        framespacing="0"
-        allowfullscreen="true"
-        width="640"
-        height="360">
-      </iframe>
-    </div>
-    <p class="info-text">Replace <code>bvid</code> with your Bilibili video ID</p>
-  </section>
-
-  <!-- Image Gallery Section -->
-  <section class="media-section">
-    <h2>Images & GIFs</h2>
-    <div class="gallery">
-      <img src="/webstorm-icon-logo.svg" alt="Example image" class="gallery-item">
-      <img src="/javascript.svg" alt="Example image" class="gallery-item">
-      <img src="/technologies.svg" alt="Example image" class="gallery-item">
-    </div>
-    <p class="info-text">Add your own images to the <code>/public</code> folder</p>
-  </section>
-
-  <!-- Video Section -->
-  <section class="media-section">
-    <h2>Local Video</h2>
-    <video controls width="640" class="video-player">
-      <source src="/your-video.mp4" type="video/mp4">
-      Your browser does not support the video tag.
-    </video>
-    <p class="info-text">Add video files to <code>/public</code> folder</p>
-  </section>
-
-  <!-- Interactive Demo (Original Counter) -->
-  <section class="media-section">
-    <h2>Interactive Counter Demo</h2>
-    <div class="counter">
-      <div class="counter-info">
-        <p class="counter-text">Counter is</p>
-        <p class="counter-value" id="counter-value"></p>
-      </div>
-      <div class="counter-interaction">
-        <button id="increaseByOne" type="button">+1</button>
-        <button id="increaseByTwo" type="button">+2</button>
-        <button id="decreaseByOne" type="button">-1</button>
-        <button id="decreaseByTwo" type="button">-2</button>
-      </div>
-    </div>
-  </section>
-</main>
-
-<footer class="footer">
-  <p>Built with Vite + TypeScript | Deployed on Cloudflare Pages</p>
-</footer>
-
-<script type="module" src="/src/main.ts"></script>
-</body>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>方丈 wtybill 观众站</title>
+    <meta name="description" content="炉石主播 wtybill（方丈）的观众站：直播状态、二创视频、梗百科。" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body data-page="home">
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
 </html>
