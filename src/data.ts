@@ -47,7 +47,10 @@ export const creators: Creator[] = [
     fans: '3.2万',
     kind: '弹幕数据集锦与金曲',
     about: '用弹幕数据找出直播间最爆的片段，做成月度集锦，还把方丈的口头禅写成歌。',
-    works: [{ title: '【丈时刻】wtybill搞笑集锦' }, { title: '【方丈】猪之歌' }, { title: '炉大爆' }],
+    works: [
+      { title: '【方丈】方丈昨晚最爆的一场对局记录，逆天龟运！', bv: 'BV17X1EzUEar' },
+      { title: '【方丈】猪之歌：来听听方丈怎么骂肥猪的', bv: 'BV11A456DE3s' },
+    ],
   },
   {
     name: '0海之影0',
@@ -71,7 +74,15 @@ export const creators: Creator[] = [
     fans: '228.6万',
     kind: '逗鱼时刻',
     about: '炉石圈最大的周更节目《逗鱼时刻》。方丈是常客，片头那句采访也出自他。',
-    works: [{ title: '【逗鱼时刻】第208期 方丈金卡少 说完我就跑' }],
+    works: [{ title: '【逗鱼时刻】第504期 我就知道会爆的！', bv: 'BV1TakrzDETa' }],
+  },
+  {
+    name: '一斤牙龈切片师',
+    uid: '398212342',
+    fans: '1万',
+    kind: '直播切片',
+    about: '炉石区的切片大户，什么主播都切。方丈有名场面的时候，这里通常当天就有。',
+    works: [{ title: '【方丈】奥妮克希亚一出！方丈真憋不住了！', bv: 'BV1z5Wj63EeN' }],
   },
 ];
 
@@ -105,7 +116,41 @@ export const videos: { group: string; note: string; items: Video[] }[] = [
       { title: '【wtybill】方丈“笑而不语”纯享版合集', bv: 'BV1gHWg6GEka', by: '谷神未死', date: '2026-11-10' },
     ],
   },
+  {
+    group: '集锦与金曲',
+    note: '弹幕数据挑出来的爆点，还有写成歌的口头禅。',
+    items: [
+      { title: '【方丈】方丈昨晚最爆的一场对局记录，逆天龟运！', bv: 'BV17X1EzUEar', by: 'SamSamSam丶', date: '2026-11-26' },
+      { title: '【方丈】丈🐢哈🤣哈🤣 十月篇：wtybill十月搞笑片段集锦', bv: 'BV1cfWn6oEvm', by: 'SamSamSam丶', date: '2026-11-08' },
+      { title: '【方丈】鲨猪之歌 音乐纯享版', bv: 'BV152W76MEN9', by: 'SamSamSam丶', date: '2026-11-08' },
+      { title: '【方丈】猪之歌：来听听方丈怎么骂肥猪的', bv: 'BV11A456DE3s', by: 'SamSamSam丶', date: '2026-11-06' },
+      { title: '【WTYBILL】方丈2025最搞笑的片段合集', bv: 'BV1ndkbBdEuY', by: 'SamSamSam丶', date: '2026-01-18' },
+    ],
+  },
+  {
+    group: '切片与节目',
+    note: '其他作者的单条切片，和有方丈出场的周更节目。',
+    items: [
+      { title: '【逗鱼时刻】第504期 我就知道会爆的！', bv: 'BV1TakrzDETa', by: '天天卡牌', date: '2026-12-03' },
+      { title: '【方丈】野兽霍弗收敌人头，你们应该懂我意思！', bv: 'BV12Esg6TEJe', by: '一斤牙龈切片师', date: '2026-11-17' },
+      { title: '【方丈】奥妮克希亚一出！方丈真憋不住了！', bv: 'BV1z5Wj63EeN', by: '一斤牙龈切片师', date: '2026-11-10' },
+    ],
+  },
 ];
+
+// 首页“最近值得看”：所有作者的视频按日期排，同一位作者最多出现两条。
+export function recent(count: number): Video[] {
+  const seen = new Map<string, number>();
+  return videos
+    .flatMap((g) => g.items)
+    .sort((a, b) => b.date.localeCompare(a.date))
+    .filter((v) => {
+      const n = seen.get(v.by) ?? 0;
+      seen.set(v.by, n + 1);
+      return n < 2;
+    })
+    .slice(0, count);
+}
 
 export type Meme = { term: string; origin: string; reply?: string };
 
