@@ -100,7 +100,7 @@ button:hover { background: var(--belly); }
 }
 .face:hover { background: none; }
 .face svg { width: 100%; height: auto; overflow: visible; }
-.face .shades { transition: transform 0.2s; transform-origin: 110px 108px; }
+.face .shades { transition: transform 0.2s; transform-origin: 110px 100px; }
 .face:hover .shades { transform: translateY(5px) rotate(-3deg); }
 .face.poked { animation: poke 0.45s ease; }
 @keyframes poke { 30% { transform: rotate(-9deg) scale(1.06); } 65% { transform: rotate(6deg); } }
