@@ -136,6 +136,22 @@ function showMeme(i: number) {
   (document.getElementById('daily-link') as HTMLAnchorElement).href = `/memes.html#m${i}`;
 }
 
+// 把“今日一梗”的高度锁成最长那条的高度，换梗时照片和下面的内容就不会跟着跳。
+function lockMemeHeight() {
+  const daily = document.getElementById('daily');
+  if (!daily) return;
+  const probe = document.createElement('div');
+  probe.style.cssText = `position:absolute;visibility:hidden;pointer-events:none;width:${daily.clientWidth}px`;
+  daily.parentElement!.appendChild(probe);
+  let max = 0;
+  for (const m of allMemes()) {
+    probe.innerHTML = memeCard(m);
+    max = Math.max(max, probe.offsetHeight);
+  }
+  probe.remove();
+  daily.style.minHeight = `${max}px`;
+}
+
 function randomMeme() {
   const all = allMemes();
   const current = Number(document.getElementById('daily')!.dataset.i ?? -1);
@@ -323,6 +339,13 @@ app.innerHTML = header + `<main>${(pages[page] ?? home)()}</main>` + footer;
 if (page === 'home') {
   loadLive();
   randomMeme();
+  lockMemeHeight();
+  document.fonts?.ready.then(lockMemeHeight);
+  let resizeTimer = 0;
+  window.addEventListener('resize', () => {
+    clearTimeout(resizeTimer);
+    resizeTimer = window.setTimeout(lockMemeHeight, 120);
+  });
   const poke = document.getElementById('poke')!;
   const next = () => {
     randomMeme();
