@@ -57,7 +57,7 @@ export const creators: Creator[] = [
     uid: '422913899',
     fans: '2033',
     kind: '每日完整回放',
-    about: '每天一条完整录播，标题格式是【日期】wtybill：直播间标题。错过直播来这里补。',
+    about: '每天一条完整录播，标题是【日期】wtybill：直播间标题。错过直播来这里补。',
     works: [{ title: '【2026-12-09】wtybill：昨天2个12胜！', bv: 'BV1rNCBzvEMC' }],
   },
   {
