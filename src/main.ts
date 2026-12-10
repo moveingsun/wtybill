@@ -33,20 +33,20 @@ const footer = `
   <p>${ext(links.douyu, '斗鱼 57321')}${ext(links.yuba, '斗鱼鱼吧')}${ext(links.twitch, 'Twitch')}${ext(links.bilibili, 'B站 炉石-bill')}</p>
 </footer>`;
 
-// 原创简笔画：寸头，加一副杰尼龟军团同款的尖角墨镜。不是照片，也不是任何人的作品截图。
+// 原创简笔画：寸头，加一副杰尼龟军团同款的尖角墨镜（上沿平、外角尖、带白色反光）。不是照片，也不是任何人的作品截图。
 const face = `
 <svg viewBox="0 0 220 210" role="img" aria-label="戴着尖角墨镜的方丈简笔画">
   <path d="M24 210 Q110 138 196 210Z" fill="#3f93b8"/>
   <circle cx="46" cy="110" r="15" fill="#e9bd92"/><circle cx="174" cy="110" r="15" fill="#e9bd92"/>
   <ellipse cx="110" cy="106" rx="64" ry="72" fill="#f2cda6"/>
   <path d="M47 96 Q46 30 110 30 Q174 30 173 96 Q142 66 110 66 Q78 66 47 96Z" fill="#2a2f3d"/>
-  <path d="M82 160 Q110 180 138 158" fill="none" stroke="#8a4230" stroke-width="6" stroke-linecap="round"/>
+  <path d="M84 164 Q110 182 136 162" fill="none" stroke="#8a4230" stroke-width="6" stroke-linecap="round"/>
   <g class="shades">
-    <clipPath id="visor"><path d="M110 98 L2 62 Q16 118 50 138 Q84 152 104 124 L110 114 L116 124 Q136 152 170 138 Q204 118 218 62 Z"/></clipPath>
-    <path d="M110 98 L2 62 Q16 118 50 138 Q84 152 104 124 L110 114 L116 124 Q136 152 170 138 Q204 118 218 62 Z" fill="#0b1222" stroke="#f8fcfd" stroke-width="3.5" stroke-linejoin="round"/>
-    <g clip-path="url(#visor)" stroke="#b9b2ea" stroke-width="11">
-      <path d="M26 142 L58 70 M52 150 L84 84"/>
-      <path d="M138 150 L170 84 M164 142 L196 70"/>
+    <clipPath id="visor"><path d="M0 70 L106 89 L114 89 L220 70 L167 138 L124 146 L116 106 L104 106 L96 146 L53 138 Z"/></clipPath>
+    <path d="M0 70 L106 89 L114 89 L220 70 L167 138 L124 146 L116 106 L104 106 L96 146 L53 138 Z" fill="#0b1222" stroke="#f8fcfd" stroke-width="3" stroke-linejoin="miter"/>
+    <g clip-path="url(#visor)" stroke="#fff" stroke-linecap="butt">
+      <path d="M36 150 L66 70 M146 150 L176 70" stroke-width="9" opacity=".92"/>
+      <path d="M56 150 L86 70 M166 150 L196 70" stroke-width="4" opacity=".8"/>
     </g>
   </g>
 </svg>`;
