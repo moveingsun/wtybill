@@ -33,25 +33,21 @@ const footer = `
   <p>${ext(links.douyu, '斗鱼 57321')}${ext(links.yuba, '斗鱼鱼吧')}${ext(links.twitch, 'Twitch')}${ext(links.bilibili, 'B站 炉石-bill')}</p>
 </footer>`;
 
-// 原创简笔画：寸头、超大墨镜、肩上一只鹦鹉。不是照片，也不是任何人的作品截图。
+// 原创简笔画：寸头，加一副杰尼龟军团同款的尖角墨镜。不是照片，也不是任何人的作品截图。
 const face = `
-<svg viewBox="0 0 220 210" role="img" aria-label="戴着超大墨镜的方丈简笔画">
+<svg viewBox="0 0 220 210" role="img" aria-label="戴着尖角墨镜的方丈简笔画">
   <path d="M24 210 Q110 138 196 210Z" fill="#3f93b8"/>
   <circle cx="46" cy="110" r="15" fill="#e9bd92"/><circle cx="174" cy="110" r="15" fill="#e9bd92"/>
   <ellipse cx="110" cy="106" rx="64" ry="72" fill="#f2cda6"/>
   <path d="M47 96 Q46 30 110 30 Q174 30 173 96 Q142 66 110 66 Q78 66 47 96Z" fill="#2a2f3d"/>
   <path d="M82 160 Q110 180 138 158" fill="none" stroke="#8a4230" stroke-width="6" stroke-linecap="round"/>
   <g class="shades">
-    <path d="M12 92 H208" stroke="#0b1222" stroke-width="7" stroke-linecap="round"/>
-    <rect x="14" y="84" width="88" height="58" rx="20" fill="#0b1222"/>
-    <rect x="118" y="84" width="88" height="58" rx="20" fill="#0b1222"/>
-    <path d="M30 128 L62 94 M44 132 L70 104 M134 128 L166 94 M148 132 L174 104" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".28"/>
-  </g>
-  <g class="parrot">
-    <ellipse cx="190" cy="166" rx="15" ry="20" fill="#58b04a"/>
-    <circle cx="186" cy="146" r="12" fill="#6cc25c"/>
-    <path d="M176 146 L164 150 L177 154Z" fill="#f0a030"/>
-    <circle cx="184" cy="143" r="2.6" fill="#16233b"/>
+    <clipPath id="visor"><path d="M110 98 L2 62 Q16 118 50 138 Q84 152 104 124 L110 114 L116 124 Q136 152 170 138 Q204 118 218 62 Z"/></clipPath>
+    <path d="M110 98 L2 62 Q16 118 50 138 Q84 152 104 124 L110 114 L116 124 Q136 152 170 138 Q204 118 218 62 Z" fill="#0b1222" stroke="#f8fcfd" stroke-width="3.5" stroke-linejoin="round"/>
+    <g clip-path="url(#visor)" stroke="#b9b2ea" stroke-width="11">
+      <path d="M26 142 L58 70 M52 150 L84 84"/>
+      <path d="M138 150 L170 84 M164 142 L196 70"/>
+    </g>
   </g>
 </svg>`;
 
