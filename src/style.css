@@ -87,16 +87,16 @@ button:hover { background: var(--belly); }
 .dm-toggle:hover { background: var(--paper); color: var(--ink); }
 
 .stage-core {
-  display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
   gap: clamp(1.5rem, 4vw, 3.5rem); align-items: center;
   padding: clamp(1.25rem, 3vw, 2.25rem) clamp(1.1rem, 4vw, 3rem);
 }
 
 /* 墨镜方丈和他说的话 */
-.oracle { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1.1rem; align-items: center; }
+.oracle { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1.1rem; align-items: end; }
 .face {
   width: clamp(8.5rem, 18vw, 13rem); padding: 0; border: 0; border-radius: 12px;
-  background: none; line-height: 0; align-self: end;
+  background: none; line-height: 0;
 }
 .face:hover { background: none; }
 .face img { width: 100%; height: auto; display: block; transition: transform 0.2s; transform-origin: 50% 100%; }
@@ -107,10 +107,10 @@ button:hover { background: var(--belly); }
 
 .bubble {
   position: relative; background: var(--paper); color: var(--ink);
-  border-radius: 18px; padding: 1.1rem 1.3rem 1rem; min-height: 13.5rem;
+  border-radius: 18px; padding: 1.1rem 1.3rem 1rem;
 }
 .bubble::before {
-  content: ''; position: absolute; left: -0.8rem; top: 50%; margin-top: -0.7rem;
+  content: ''; position: absolute; left: -0.8rem; bottom: 5.5rem;
   border: 0.7rem solid transparent; border-right-color: var(--paper); border-left: 0;
 }
 .bubble h2 { font: 600 var(--step--1) / 1.4 var(--sans); color: var(--ink-soft); margin-bottom: 0.3rem; }
@@ -243,7 +243,7 @@ button:hover { background: var(--belly); }
 }
 @media (max-width: 30rem) {
   .oracle { grid-template-columns: minmax(0, 1fr); justify-items: start; }
-  .bubble::before { left: 2.2rem; top: -0.75rem; margin: 0; border: 0.7rem solid transparent; border-bottom-color: var(--paper); border-top: 0; }
+  .bubble::before { left: 2.2rem; top: -0.75rem; bottom: auto; margin: 0; border: 0.7rem solid transparent; border-bottom-color: var(--paper); border-top: 0; }
   .sticker { font-size: var(--step-1); }
   .sticker-wall li:nth-child(3n + 1) .sticker { font-size: var(--step-2); }
   .video-list li { grid-template-columns: 3.4rem minmax(0, 1fr); gap: 0.7rem; }
