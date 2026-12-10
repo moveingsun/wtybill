@@ -95,16 +95,15 @@ button:hover { background: var(--belly); }
 /* 墨镜方丈和他说的话 */
 .oracle { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1.1rem; align-items: center; }
 .face {
-  width: clamp(7.5rem, 16vw, 11.5rem); padding: 0; border: 0; border-radius: 50%;
-  background: none; line-height: 0;
+  width: clamp(8.5rem, 18vw, 13rem); padding: 0; border: 0; border-radius: 12px;
+  background: none; line-height: 0; align-self: end;
 }
 .face:hover { background: none; }
-.face svg { width: 100%; height: auto; overflow: visible; }
-.face .shades { transition: transform 0.2s; transform-origin: 110px 100px; }
-.face:hover .shades { transform: translateY(5px) rotate(-3deg); }
-.face.poked { animation: poke 0.45s ease; }
-@keyframes poke { 30% { transform: rotate(-9deg) scale(1.06); } 65% { transform: rotate(6deg); } }
-@media (prefers-reduced-motion: reduce) { .face.poked { animation: none; } .face .shades { transition: none; } }
+.face img { width: 100%; height: auto; display: block; transition: transform 0.2s; transform-origin: 50% 100%; }
+.face:hover img { transform: rotate(-2deg) scale(1.03); }
+.face.poked { animation: poke 0.45s ease; transform-origin: 50% 100%; }
+@keyframes poke { 30% { transform: rotate(-7deg) scale(1.05); } 65% { transform: rotate(5deg); } }
+@media (prefers-reduced-motion: reduce) { .face.poked { animation: none; } .face img { transition: none; } }
 
 .bubble {
   position: relative; background: var(--paper); color: var(--ink);
