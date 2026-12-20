@@ -134,6 +134,7 @@ export const videos: { group: string; note: string; items: Video[] }[] = [
     group: '切片与节目',
     note: '其他作者的单条切片，以及方丈出镜的周更节目。',
     items: [
+      { title: '【逗鱼时刻】第505期 主播你为什么改演默剧了？', bv: 'BV1QamdzyE3B', by: '天天卡牌', date: '2026-12-10' },
       { title: '【逗鱼时刻】第504期 我就知道会爆的！', bv: 'BV1TakrzDETa', by: '天天卡牌', date: '2026-12-03' },
       { title: '【方丈】野兽霍弗收敌人头，你们应该懂我意思！', bv: 'BV12Esg6TEJe', by: '一斤牙龈切片师', date: '2026-11-17' },
       { title: '【方丈】奥妮克希亚一出！方丈真憋不住了！', bv: 'BV1z5Wj63EeN', by: '一斤牙龈切片师', date: '2026-11-10' },
