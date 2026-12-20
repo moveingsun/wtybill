@@ -122,6 +122,7 @@ export const videos: { group: string; note: string; items: Video[] }[] = [
     group: '集锦与金曲',
     note: '用弹幕数据挑出来的爆点，还有写成歌的口头禅。',
     items: [
+      { title: '【丈哈哈】方丈搞笑变态狗运倒霉精彩集锦#12月篇', bv: 'BV1vvUszKEaM', by: 'SamSamSam丶', date: '2026-12-20' },
       { title: '【方丈】方丈昨晚最爆的一场对局记录，逆天龟运！', bv: 'BV17X1EzUEar', by: 'SamSamSam丶', date: '2026-11-26' },
       { title: '【方丈】丈🐢哈🤣哈🤣 十月篇：wtybill十月搞笑片段集锦', bv: 'BV1cfWn6oEvm', by: 'SamSamSam丶', date: '2026-11-08' },
       { title: '【方丈】鲨猪之歌 音乐纯享版', bv: 'BV152W76MEN9', by: 'SamSamSam丶', date: '2026-11-08' },
